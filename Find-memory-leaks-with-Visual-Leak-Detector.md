@@ -7,7 +7,7 @@ Looking for memory leaks in SimModel when used in PK-Sim (MoBi, etc. - same proc
 5. Copy **OSPSuite.SimModelNative.dll** and **OSPSuite.SimModelNative.pdb** from _<SimModel_SolutionDir>\Build\\**Debug**\x64_ into the PK-Sim folder
 6. Copy the **_Debug_** version of **OSPSuite.FuncParserNative.dll** and **OSPSuite.FuncParserNative.pdb** from the corresponding Nuget package into the PK-Sim folder
 7. Copy the **_Debug_** version of **OSPSuite.SimModelSolver_CVODES.dll** and **OSPSuite.SimModelSolver_CVODES.pdb** from the corresponding Nuget package into the PK-Sim folder
-8. Open "C:\Program Files (x86)\Visual Leak Detector\vld.ini" in a text editor and set
+8. Open "**C:\Program Files (x86)\Visual Leak Detector\vld.ini**" in a text editor and set
 * `AggregateDuplicates = yes`
 * `ForceIncludeModules = <list of additional C++ libs to include> `
 E.g. to profile FuncParser as well: `ForceIncludeModules = OSPSuite.FuncParserNative.dll`
